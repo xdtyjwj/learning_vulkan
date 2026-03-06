@@ -1,0 +1,79 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+
+# Visual Studio Build Results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# CLion / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# C++ compiled files
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.ilk
+*.pdb
+*.idb
+*.tlog
+*.recipe
+*.pch
+*.ipch
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# Vulkan
+*.spv
+*.vert
+*.frag
+*.comp
+*.geom
+*.tesc
+*.tese
+!shaders/*.vert
+!shaders/*.frag
+!shaders/*.comp
+!shaders/*.geom
+!shaders/*.tesc
+!shaders/*.tese
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc
+*.swp
+*.swo
+*~
